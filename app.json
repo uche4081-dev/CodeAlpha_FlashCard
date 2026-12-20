@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "SableDeck",
+    "slug": "sabledeck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#101116"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sabledeck.flashcards"
+    },
+    "android": {
+      "package": "com.sabledeck.flashcards",
+      "adaptiveIcon": {
+        "backgroundColor": "#101116"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
