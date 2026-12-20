@@ -119,9 +119,3 @@ git push -u origin main
 If GitHub rejects the push because the remote repository already contains commits, do not force-push. Check the repository contents first and merge the existing history before retrying.
 
 Make sure `node_modules/`, `.expo/` and build output are excluded by `.gitignore`; do not upload the `node_modules` folder.
-
-## Project name
-
-SableDeck is the working project name. Trademark and company-register clearance should be completed before commercial release.
-
----
